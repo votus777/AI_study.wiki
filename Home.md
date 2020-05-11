@@ -1,1 +1,4 @@
-Welcome to the AI wiki!
+
+일기장임 
+
+아무튼 일기장임
