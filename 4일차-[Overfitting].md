@@ -94,5 +94,6 @@ over-fitting 과 under-fitting은 trade off 관계라서
 
 ~~조금만 생각해보면 이게 꼭 들어맞는 설명은 아니지만 일단 이해하기 쉽게만 기록~~
 
+~~배고프다~~
 
 `reference : https://www.tensorflow.org/tutorials/keras/overfit_and_underfit?hl=ko`
