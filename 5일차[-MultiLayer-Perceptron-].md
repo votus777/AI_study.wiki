@@ -133,9 +133,9 @@ hidden layer에 전달되고 최종적으로 output이 나온다.
 
 
 
-``
 
-* Reference 
+
+`Reference`
 
 - https://gomguard.tistory.com/184  
 - https://ebbnflow.tistory.com/132?category=738689  
