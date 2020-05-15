@@ -118,10 +118,26 @@ ReLU(Rectified Linear Unit) 함수가 나왔다.
 ```
 ~~속으로 렐루 렐루가 뭐지 했는데 이제야 알았다~~
 
+## MLP의 단점 
+MLP는 입력층에서 데이터를 받으면 각 node에서 변환되어   
+hidden layer에 전달되고 최종적으로 output이 나온다. 
 
+문제는 이 hidden layer 안에서 output과 실제값을 비교하면서   
+그 차이를 줄이는 방향으로 연결 강도를 조절하는데, 
+
+우리는 이 hidden layer안에서 
+대체 어느 부분이 잘못되어 오차를 계속 유발시키는지 알 수가 없다.
+
+
+
+
+
+
+``
 
 * Reference 
 
--https://gomguard.tistory.com/184  
--https://ebbnflow.tistory.com/132?category=738689  
--http://www.aistudy.com/  
+- https://gomguard.tistory.com/184  
+- https://ebbnflow.tistory.com/132?category=738689  
+- http://www.aistudy.com/  
+- http://www.aistudy.com/neural/MLP_kim.htm#_bookmark_9fe760
