@@ -110,3 +110,10 @@ ReLU(Rectified Linear Unit) 함수가 나왔다.
 ```
 ~~속으로 렐루 렐루가 뭐지 했는데 이제야 알았다~~
 
+
+
+* Reference 
+
+-https://gomguard.tistory.com/184  
+-https://ebbnflow.tistory.com/132?category=738689  
+-http://www.aistudy.com/  
