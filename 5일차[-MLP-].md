@@ -4,7 +4,8 @@
 
 ## Multi Layer Perceptron 
 
-!(MLP)[https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FkEism%2FbtqAPePsybO%2FZKel2l3caDHLqEgGsqWuP0%2Fimg.jpg]
+![MLP](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FkEism%2FbtqAPePsybO%2FZKel2l3caDHLqEgGsqWuP0%2Fimg.jpg)
+
 이렇게 생겼다. 사실 계속 만지고 있었던게 이 녀석
 
 퍼셉트론으로 이루어진 Layer층 여러 개를 선형으로 붙여 놓은 것. 
