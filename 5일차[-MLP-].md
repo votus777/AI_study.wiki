@@ -4,7 +4,7 @@
 
 ## Multi Layer Perceptron 
 
-![MLP](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FkEism%2FbtqAPePsybO%2FZKel2l3caDHLqEgGsqWuP0%2Fimg.jpg)
+![MLP](https://t1.daumcdn.net/cfile/tistory/992552455AAE824D0A)
 
 이렇게 생겼다. 사실 계속 만지고 있었던게 이 녀석
 
