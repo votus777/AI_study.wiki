@@ -1,0 +1,56 @@
+### ANN (Artifical Neural Network) 
+
+가장 넓은 범주의 개념
+
+굳이 설명 안해도 어차피 아래에 있는 것들이 다 포함된다.
+
+## DNN (Deep Neural Network) 
+- 우리가 하던거 
+
+(입력층 - 은닉층 (Hidden Layer) - 출력층)
+
+## CNN (Convolution Neural Network) 합성곱신경망
+
+- Convolution Layer와 Pooling Layer의 복합적인 구성
+
+
+''Convolution : 데이터를 추출하고 압축하는 과정, 파라미터의 갯수를 줄임  
+Pooling : 데이터의 사이즈 축소 및 노이즈 상쇄``
+
+
+
+-> 이미지를 통째로 처리하는 대신에 타일로 나눠서 처리 
+
+정보추출 문장분류 얼굴인식 등에 쓰임
+
+
+##RNN (Recurrent Neural Network) 순환신경망
+
+순차적인 데이터 처리 (=시퀀트 데이터 = 시계열 데이터)에 적합,
+기존 네트워크는 가변적인 데이터에 적합하지 않음 
+
+현재의 학습과 과거의 학습의 연결을 가능- 과거의 데이터가 미래에 영향을 줌
+Hidden state 에서 기억 및 메모리 수정
+
+단점은 입력과 출력 사이의 거리가 멀수록 
+그 관계성이 약해짐. 가장 최근의 데이터가 가장 강한 비중을 차지함 
+
+갭이 크면 클수록 정확도 떨어짐 -> 장기 의존성 문제 
+
+이런 문제를 보완한 변형 모델이 바로...
+
+## LSTM (Long Short Term Memory Networks) 장단기 메모리 네트워크
+
+1. LSTM은 RNN의 셀 스테이트 안에 3가지 게이트를 둔다. 
+2. Sigmoid 함수를 이용한 forget gate layer - 정보를 버릴지 가질지 선택
+3. In put gate layer - 다시 함수를 이용해 어떤 값을 업데이트 할 지 결정
+4. 그 다음 tanh layer를 통해 셀 스테이트 안에 저장될 새로운 후보값 생성
+5. 어쩌구 저쩌구
+
+변칙 패턴들도 워낙 많아서 여기저기 설명이 다 다르다. 
+
+> reference
+- https://ebbnflow.tistory.com/119
+- https://dreamgonfly.github.io/rnn/2017/09/04/understanding-rnn.html
+- https://brunch.co.kr/@chris-song/9
+
