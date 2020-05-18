@@ -132,7 +132,9 @@ hidden layer에 전달되고 최종적으로 output이 나온다.
 우리는 이 hidden layer안에서 
 대체 어느 부분이 잘못되어 오차를 계속 유발시키는지 알 수가 없다.
 
+또한 이런 Feed Forward Network (FFN)에서는 한 방향으로 쭉 흐르기에 
 
+오차에 대한 가중치의 조절이 불가능하다. 
 
 
 
@@ -145,3 +147,4 @@ hidden layer에 전달되고 최종적으로 output이 나온다.
 - https://ebbnflow.tistory.com/132?category=738689  
 - http://www.aistudy.com/  
 - http://www.aistudy.com/neural/MLP_kim.htm#_bookmark_9fe760
+- https://m.blog.naver.com/tjdudwo93/221072421443
