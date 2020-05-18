@@ -53,7 +53,7 @@ Hidden state 에서 기억 및 메모리 수정
 
 변칙 패턴들도 워낙 많아서 여기저기 설명이 다 다르다. 
 
-> reference
+`reference`
 - https://ebbnflow.tistory.com/119
 - https://dreamgonfly.github.io/rnn/2017/09/04/understanding-rnn.html
 - https://brunch.co.kr/@chris-song/9
