@@ -19,13 +19,16 @@
   ``Pooling : 데이터의 사이즈 축소 및 노이즈 상쇄``
 
 
-
-- 이미지를 통째로 처리하는 대신에 타일로 나눠서 처리 
+- 이미지를 통째로 처리하는 대신에 타일로 나눠서 처리
+- 데이터 손실은 일어나지만 어차피 모든 데이터가 아닌 feature 데이터를 뽑아내는데 주안점
 
 - 정보추출 문장분류 얼굴인식 등에 쓰임
 
+## RNN (**Recursive** Neural Network) 재귀신경망
 
-## RNN (Recurrent Neural Network) 순환신경망
+
+
+## RNN (**Recurrent** Neural Network) 순환신경망
 
 - 순차적인 데이터 처리 (=시퀀트 데이터 = 시계열 데이터)에 적합,
 기존 네트워크는 가변적인 데이터에 적합하지 않음 
@@ -36,15 +39,15 @@ Hidden state 에서 기억 및 메모리 수정
 - 단점은 입력과 출력 사이의 거리가 멀수록 
 그 관계성이 약해짐. 가장 최근의 데이터가 가장 강한 비중을 차지함 
 
-- 갭이 크면 클수록 정확도 떨어짐 -> 장기 의존성 문제 
+- 갭이 크면 클수록 역전파시 gradient가 떨어져 정확도 낮아짐 -> 장기 의존성 문제 
 
 - 이런 문제를 보완한 변형 모델이 바로...
 
 ## LSTM (Long Short Term Memory Networks) 
 
 1. LSTM은 RNN의 셀 스테이트 안에 3가지 게이트를 둔다. 
-2. Sigmoid 함수를 이용한 forget gate layer - 정보를 버릴지 가질지 선택
-3. In put gate layer - 다시 함수를 이용해 어떤 값을 업데이트 할 지 결정
+2. Sigmoid 함수를 이용한 forget gate layer - 정보를 잊어버릴지 가질지 선택
+3. In put gate layer - 다시 함수를 이용해 어떤 값을 저장할 지 결정
 4. 그 다음 tanh layer를 통해 셀 스테이트 안에 저장될 새로운 후보값 생성
 5. 어쩌구 저쩌구
 
