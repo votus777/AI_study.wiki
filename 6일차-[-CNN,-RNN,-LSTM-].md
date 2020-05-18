@@ -26,7 +26,7 @@
 
 ## RNN (**Recursive** Neural Network) 재귀신경망
 
-
+모른다. 하기 싫다
 
 ## RNN (**Recurrent** Neural Network) 순환신경망
 
