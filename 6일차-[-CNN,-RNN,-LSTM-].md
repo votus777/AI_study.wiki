@@ -7,7 +7,8 @@
 ## DNN (Deep Neural Network) 
 - 우리가 하던거 
 
-- (입력층 - 은닉층 (Hidden Layer) - 출력층)
+- 여러 **비선형 변환기법**의 조합을 통해 높은 수준의 추상화  
+  (다량의 복잡한 자료들에서 핵심적인 내용만 추려내는 작업)을 시도하는 기계학습 알고리즘의 집합
 
 ## CNN (Convolution Neural Network) 합성곱신경망
 
