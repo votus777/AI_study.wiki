@@ -3,7 +3,7 @@
 
 ![RNN](https://i.stack.imgur.com/mRXLh.png)  
 
-                                          기본적인 simpleRNN의 연결구조
+                                        기본적인 simpleRNN의 연결구조
 
 
 오로지 다음 레이어의 노드들 하고 연결되는 FFNN과 다르게 LSTM같은 RNN은 같은 층의 노드들끼리도 서로 연결되어 연산이 일어난다.   
