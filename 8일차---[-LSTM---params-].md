@@ -1,0 +1,28 @@
+## LSTM의 parameters
+
+
+![RNN](https://i.stack.imgur.com/mRXLh.png)  
+
+                                          기본적인 simpleRNN의 연결구조
+
+
+오로지 다음 레이어의 노드들 하고 연결되는 FFNN과 다르게 LSTM같은 RNN은 같은 층의 노드들끼리도 서로 연결되어 연산이 일어난다.   
+
+그래서 각 단계마다 다른 노드 뿐만 아니라 자기 자신에게도 순환되는   
+
+새로운 순환 input이 생겨나서 _**(노드의 갯수 * 노드의 갯수)**_ 만큼 params이 추가된다.    
+
+거기에 기존의 FFNN과 똑같이 _**((input_dim + 1 ) * 노드의 갯수 )**_만큼 연결되어 있는데 여기서 하나의 LSTM 노드 안에는  
+
+3개의 sigmoid 1개의 tanh 활성화 함수 층을 가지고 있다. 즉 노드가 인풋을 받으면 내부적으로 4번의 연산이 일어나는 것이다.   
+
+따라서 총 parameter의 수에 _***4**_를 해줘야 최종 parameter 값이 나오게 된다. 단 이 연산은 LSTM 노드만 해당된다.   
+
+
+
+공식은 이렇다 : params = 4 * ((size_of_input + 1) * size_of_output + size_of_output^2)  
+
+
+
+![LSTM](https://i.stack.imgur.com/MLGXm.png)  
+                                                   LSTM 유닛 내부 구조
