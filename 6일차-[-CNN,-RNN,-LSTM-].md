@@ -44,7 +44,8 @@ Hidden state 에서 기억 및 메모리 수정
 
 - 갭이 크면 클수록 역전파시 gradient가 떨어져 정확도 낮아짐 -> 장기 의존성 문제 
 
-- 이런 문제를 보완한 변형 모델이 바로...
+- 이런 문제를 보완한 변형 모델들이   
+  SimpleRNN(그냥 RNN), GRU(게이트 순환 유닛) 등이 있는데 그 중 하나가  바로...
 
 ## LSTM (Long Short Term Memory Networks) 
 
