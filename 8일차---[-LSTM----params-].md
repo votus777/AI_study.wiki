@@ -31,7 +31,8 @@ _**((input_dim + 1 ) * 노드의 갯수 )**_ 만큼 연결되어 있는데 여�
 * 공식 : num_params = [(num_units + input_dim + 1) * num_units] * 4
 
 
-그러므로 keras29_lstm.py의 경우 LSTM 유닛의 갯수 10개, input_dim = 1 이므로 계산하면 총 480이 나오게 된다.  
+그러므로 keras29_lstm.py의 경우   
+LSTM 유닛의 갯수 10개, input_dim = 1 이므로 계산하면 총 480이 나오게 된다.  
 
 
 ![LSTM](https://i.stack.imgur.com/MLGXm.png)  
