@@ -49,11 +49,15 @@ Hidden state 에서 기억 및 메모리 수정
 
 ## LSTM (Long Short Term Memory Networks) 
 
+![LSTM](https://lh3.googleusercontent.com/proxy/_H0EcLIYzz2sWX8F9wVx9ihaxSQqt_SoqJmQNSCJ_szmQg9Z85rRV2Ru0EIY9rLBa9VGSIjxnzcxtt46w8PzWLaDJYUUlpLhJyXHoN8v4qDdMx0hJpBKseLvxldScZzz)  
+
 1. LSTM은 RNN의 셀 스테이트 안에 3가지 게이트를 둔다. 
 2. Sigmoid 함수를 이용한 forget gate layer - 정보를 잊어버릴지 가질지 선택
 3. In put gate layer - 다시 함수를 이용해 어떤 값을 저장할 지 결정
 4. 그 다음 tanh layer를 통해 셀 스테이트 안에 저장될 새로운 후보값 생성
-5. 어쩌구 저쩌구
+5. 어쩌구 저쩌구..
+
+- 그래도 구현 방법은 쉽다 -> model.add(Dense)를 model.add(LSTM)으로 바꾸면 된다.  
 
 - 역시 CNN 처럼 LSTM도 이미지 분석이 가능하다고 한다. 
 
