@@ -22,8 +22,9 @@
 
 
 
-공식은 이렇다 : params = 4 * ((size_of_input + 1) * size_of_output + size_of_output^2)  
+공식은 이렇다 : num_params = [(num_units + input_dim + 1) * num_units] * 4
 
+keras29_lstm.py의 경우 LSTM 유닛의 갯수 10개, input_dim = 1 이므로 계산하면 총 480이 나오게 된다.  
 
 
 ![LSTM](https://i.stack.imgur.com/MLGXm.png)  
