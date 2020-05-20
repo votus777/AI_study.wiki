@@ -27,6 +27,8 @@
 
 - 선생님 말로는 CNN으로도 시계열 데이터 분석도 가능하다 한다.   
 
+- https://brunch.co.kr/@chris-song/24 참고
+
 ## RNN (**Recursive** Neural Network) 재귀신경망
 
 모른다. 하기 싫다
