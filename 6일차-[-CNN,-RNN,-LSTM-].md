@@ -15,7 +15,7 @@
 - Convolution Layer와 Pooling Layer의 복합적인 구성
 
 
-  ``Convolution : 데이터를 추출하고 압축하는 과정, 파라미터의 갯수를 줄임``
+  ``Convolution : 회선, 얽힘, 데이터를 추출하고 압축하는 과정, 파라미터의 갯수를 줄임``
   
   ``Pooling : 데이터의 사이즈 축소 및 노이즈 상쇄``
 
