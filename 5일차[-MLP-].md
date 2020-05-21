@@ -127,7 +127,7 @@ w가 변할 때 error가 얼마나 움직이는가 라고 볼 수 있다.
 이를 Vanishing Gradient 현상이라 한다. 
 MLP를 사용하면서 Hidden Layer를 늘리다 보면 Overfitting 과 함께 마주칠 수 있는 현상이다. 
 이 것을 해결하기 위해 새로운 activation function인 Tanh(하이퍼볼릭 탄젠트 함수)와   
-ReLU(Rectified Linear Unit) 함수가 나왔다. 
+ReLU(Rectified Linear Unit) 함수가 나왔다. (hands on 교재 365p)
 
 물론 나중에도 계속 기존 함수를 보완하는 함수들이 나오고 있다. 
 
