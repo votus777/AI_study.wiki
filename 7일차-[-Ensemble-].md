@@ -65,7 +65,7 @@ Bagging의 가장 대표적인 모델이 바로 **Random Forest**.
 
 ***
 
-      뭘 부스팅 하냐 -> Gradient Boosting, adaptive boosting(AdaBoost)
+      뭘 부스팅 하냐 -> Gradient Boosting, adaptive boosting(AdaBoost), XGBoost
 
 
 ![boosting](https://miro.medium.com/max/1400/1*k-HYpwcgzCq_Yy--05_LAw.png) 
