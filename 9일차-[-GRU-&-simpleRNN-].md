@@ -32,7 +32,8 @@
 
 - 또한 hidden state와 LSTM의 cell state를 하나로 통합시켜 계산을 간소화되어 학습 속도가 빠르다. (LSTM : 4회 연산, GRU : 3회 연산)
 
-- 하지만 LSTM과 달리 hidden state 안의 메모리와 결과값은 컨트롤이 불가능하다.  왜 그런지는 아직 모르겠다. 
+- 하지만 LSTM과 달리 hidden state 안의 메모리와 결과값은 컨트롤이 불가능하다.    
+  왜 그런지는 아직 모르겠다. 
 
 
 `reference`
