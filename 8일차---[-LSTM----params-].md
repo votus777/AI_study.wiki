@@ -42,3 +42,7 @@ LSTM 유닛의 갯수 10개, input_dim = 1 이므로 계산하면 총 480이 나
 
 ![LSTM](https://i.stack.imgur.com/MLGXm.png)  
                                                    LSTM 유닛 내부 구조
+
+
+
+![img](https://developer.ibm.com/kr/wp-content/uploads/sites/98/image8.png)
