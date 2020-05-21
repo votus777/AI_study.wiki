@@ -22,7 +22,8 @@
 
 <p align="center"><img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FcOWOzS%2Fbtqxbc8UAuI%2FjuDQk8wCqdmMIpu2NVdmQ0%2Fimg.png"></p>
 
-- LSTM를 ~~약간~~ 단순화 시킨 버전. 기존에 있던 input, output, forget gate, 3개의 게이트가 존재했었는데   
+- LSTM를 ~~약간~~ 단순화 시킨 버전.   
+  기존에 있던 input, output, forget gate, 3개의 게이트가 존재했었는데   
   GRU에서는 update gate와 reset gate 두가지 게이트만이 존재한다. 
 
 - update gate : 이전 메모리를 얼마만큼 기억할지   
