@@ -18,7 +18,7 @@
 - 이 문제를 해결하기 위해 LSTM은 이것에 다른 유닛을 관통하는 메모리 
   즉, cell state를 추가한 것이다. 
 
-# GRU ( Gated Recurrent Unit) 
+# GRU ( Gated Recurrent Unit) 게이트 순환 유닛
 
 <p align="center"><img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FcOWOzS%2Fbtqxbc8UAuI%2FjuDQk8wCqdmMIpu2NVdmQ0%2Fimg.png"></p>
 
@@ -32,7 +32,7 @@
 - update gate에서의 계산 한 번으로 Forget + input gate의 역할을 대신 할 수 있다.  
 
 - 또한 hidden state와 LSTM의 cell state를 하나로 통합시켜서 계산이 간소화되어 학습 속도가 빠르다.   
-  (LSTM : 4회 연산, GRU : 3회 연산)
+  (LSTM : 4회 연산, GRU : 3회 연산, simpleRNN : 1회 연산)
 
 - 하지만 LSTM과 달리 hidden state 안의 메모리와 결과값은 컨트롤이 불가능하다.    
   왜 그런지는 아직 모르겠다. 
