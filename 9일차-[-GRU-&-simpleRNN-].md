@@ -1,1 +1,33 @@
--
+# SimpleRNN (SimpleRNN)   
+ 
+<p align="center"><img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FbJ0i5m%2Fbtqw1t4SCKr%2FwdexFGpJzkb5z56B5PwDR0%2Fimg.png"></p>
+
+
+- 그냥 단순한 RNN 순정 유닛, vanilla RNN 이라고도 한다.  
+
+- 여기서 가중치는 hypothsis(가설) 이라고도 쓰며 h(x) = y = wx +b 모두 같은 뜻. 
+
+          각 훈련 샘플에 대해 역전파 알고리즘이 h(x)를 만들고 오차 계산 (정방향 계산) ->
+          그 다음 역방향으로 각 층을 거치면서 각 연결이 오차에 기여한 정도 측정 (역방향 계산) -> 
+          마지막으로 이 오차가 감소하도록 가중치 조정 (경사 하강법 단계) 
+
+- RNN의 Hidden state는 네트워크의 메모리라고 볼 수 있다. LSTM과 GRU는 이 state가 블랙박스 형태로 확장된 것이다. 
+
+- 그래서 RNN은 단순한 메모리 구조를 가지고 있기에 긴 시퀀스 데이터에 취약하다.   
+시간이 지나면서 초기 메모리의 영향이 점점 작아지기 때문  
+
+
+
+# GRU ( Gated Recurrent Unit) 
+
+<p align="center"><img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FcOWOzS%2Fbtqxbc8UAuI%2FjuDQk8wCqdmMIpu2NVdmQ0%2Fimg.png"></p>
+
+- LSTM의 다른 버전. 기존에 있던 input, output, 삭제 게이트가 
+
+
+
+
+`reference`
+- https://hororolol.tistory.com/166?category=806087
+- https://aikorea.org/blog/rnn-tutorial-1/
+- https://wikidocs.net/22889
