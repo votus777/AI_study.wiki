@@ -57,7 +57,7 @@ Hidden state 에서 기억 및 메모리 수정
 
 ## LSTM (Long Short Term Memory Networks) 
 
-![LSTM](https://lh3.googleusercontent.com/proxy/_H0EcLIYzz2sWX8F9wVx9ihaxSQqt_SoqJmQNSCJ_szmQg9Z85rRV2Ru0EIY9rLBa9VGSIjxnzcxtt46w8PzWLaDJYUUlpLhJyXHoN8v4qDdMx0hJpBKseLvxldScZzz)  
+![LSTM](https://wikidocs.net/images/page/22888/lstm_image1_ver2.PNG)  
 
 1. LSTM은 RNN의 셀 스테이트 안에 3가지 게이트를 둔다. 
 2. Sigmoid 함수를 이용한 forget gate layer - 정보를 보존할건지 버릴건지 선택
