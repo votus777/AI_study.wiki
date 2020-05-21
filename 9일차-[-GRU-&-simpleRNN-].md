@@ -11,11 +11,11 @@
           그 다음 역방향으로 각 층을 거치면서 각 연결이 오차에 기여한 정도 측정 (역방향 계산) -> 
           마지막으로 이 오차가 감소하도록 가중치 조정 (경사 하강법 단계) 
 
-- RNN의 Hidden state는 네트워크의 메모리라고 볼 수 있다.     
- 하지만 이것은 단순한 메모리 구조를 가지고 있기에 긴 시퀀스 데이터에 취약하다.    
-  시간이 지나면서 초기 메모리의 영향이 점점 작아지기 때문  
+- RNN의 Hidden state는 과거의 가중치 값을 받는 일종의 불완전한 메모리라고 볼 수 있다.      
+ 하지만 RNN에서 이것은 단순한 구조를 가지고 있기에 긴 시퀀스 데이터, 장기 기억에 취약하다.    
+  시간이 지나면서 초기 값의 영향이 점점 작아지기 때문  
 
-- 이 문제를 해결하기 위해 LSTM은 이것에 다른 유닛을 관통하는 cell state를 추가한 것이다. 
+- 이 문제를 해결하기 위해 LSTM은 이것에 다른 유닛을 관통하는 메모리 즉, cell state를 추가한 것이다. 
 
 # GRU ( Gated Recurrent Unit) 
 
@@ -30,10 +30,11 @@
 
 - 또한 hidden state와 LSTM의 cell state를 하나로 통합시켜 계산을 간소화되어 학습 속도가 빠르다. (LSTM : 4회 연산, GRU : 3회 연산)
 
-
+- 하지만 역시 hidden state 안의 메모리와 결과값은 컨트롤이 불가능하다.  
 
 
 `reference`
 - https://hororolol.tistory.com/166?category=806087
 - https://aikorea.org/blog/rnn-tutorial-1/
 - https://wikidocs.net/22889
+- http://journal.auric.kr/kiee/XmlViewer/f380862
