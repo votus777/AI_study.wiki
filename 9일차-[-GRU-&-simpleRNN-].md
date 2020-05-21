@@ -11,12 +11,11 @@
           그 다음 역방향으로 각 층을 거치면서 각 연결이 오차에 기여한 정도 측정 (역방향 계산) -> 
           마지막으로 이 오차가 감소하도록 가중치 조정 (경사 하강법 단계) 
 
-- RNN의 Hidden state는 네트워크의 메모리라고 볼 수 있다. LSTM과 GRU는 이 state가 블랙박스 형태로 확장된 것이다. 
+- RNN의 Hidden state는 네트워크의 메모리라고 볼 수 있다.     
+ 하지만 이것은 단순한 메모리 구조를 가지고 있기에 긴 시퀀스 데이터에 취약하다.    
+  시간이 지나면서 초기 메모리의 영향이 점점 작아지기 때문  
 
-- 그래서 RNN은 단순한 메모리 구조를 가지고 있기에 긴 시퀀스 데이터에 취약하다.   
-시간이 지나면서 초기 메모리의 영향이 점점 작아지기 때문  
-
-
+- 이 문제를 해결하기 위해 LSTM은 이것에 다른 유닛을 관통하는 cell state를 추가한 것이다. 
 
 # GRU ( Gated Recurrent Unit) 
 
@@ -25,7 +24,11 @@
 - LSTM의 다른 버전. 기존에 있던 input, output, forget gate, 3개의 게이트가 존재했었는데 
   GRU에서는 update gate와 reset gate 두가지 게이트만이 존재한다. 
 
-- hidden state의 계산을 간소화해서 학습 속도가 빠르고  
+- update gate : 이전 메모리를 얼마만큼 기억할지 // reset gate : 새로운 입력을 이전 메모리와 어떻게 합칠지 
+
+- update gate에서의 계산 한 번으로 Forget + input gate의 역할을 대신 할 수 있다.  
+
+- 또한 hidden state와 LSTM의 cell state를 하나로 통합시켜 계산을 간소화되어 학습 속도가 빠르다. (LSTM : 4회 연산, GRU : 3회 연산)
 
 
 
