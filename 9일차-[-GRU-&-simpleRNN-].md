@@ -25,7 +25,8 @@
 - LSTM의 다른 버전. 기존에 있던 input, output, forget gate, 3개의 게이트가 존재했었는데   
   GRU에서는 update gate와 reset gate 두가지 게이트만이 존재한다. 
 
-- update gate : 이전 메모리를 얼마만큼 기억할지 // reset gate : 새로운 입력을 이전 메모리와 어떻게 합칠지 
+- update gate : 이전 메모리를 얼마만큼 기억할지 
+  reset gate : 새로운 입력을 이전 메모리와 어떻게 합칠지 
 
 - update gate에서의 계산 한 번으로 Forget + input gate의 역할을 대신 할 수 있다.  
 
