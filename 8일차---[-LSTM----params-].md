@@ -9,8 +9,10 @@
 오로지 다음 레이어의 노드들 하고 연결되는 FFNN과 다르게   
 LSTM같은 RNN은 자기회귀 연산이 일어난다.   
 
-             RNN은 전체 시점에 대해서 네트워크를 펼친 다음에 역전파를 사용하며 모든 시점에 대해서 가중치를 공유합니다. 
-             RNN의 이러한 역전파 과정을 BPTT(Backpropagation through time)이라고 부릅니다.  - https://wikidocs.net/22886
+             RNN은 전체 시점에 대해서 네트워크를 펼친 다음에 역전파를 사용하며 
+             모든 시점에 대해서 가중치를 공유합니다. 
+             RNN의 이러한 역전파 과정을 BPTT(Backpropagation through time)이라고 부릅니다.    
+             - https://wikidocs.net/22886
 
 연산을 끝낸 뒤의 output을 다시 한 번 input으로 올려보낸다고 보면 된다.   
 
