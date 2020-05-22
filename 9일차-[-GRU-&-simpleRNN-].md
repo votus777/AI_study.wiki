@@ -37,7 +37,8 @@
 
 - 하지만 LSTM과 달리 hidden state 안의 메모리와 결과값은 컨트롤이 불가능하다.    
   왜 그런지는 아직 모르겠다. 
-
+ 
+- 심지어 이제 보니 무슨 엉뚱한 사진을 갖다썼었다..
 
 `reference`
 - https://hororolol.tistory.com/166?category=806087
