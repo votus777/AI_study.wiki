@@ -61,3 +61,4 @@
 
 `reference`
 - https://stackoverflow.com/questions/509211/understanding-slice-notation 
+- https://twpower.github.io/119-python-list-slicing-examples
