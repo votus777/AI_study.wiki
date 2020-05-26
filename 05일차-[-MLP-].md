@@ -129,6 +129,9 @@ MLP를 사용하면서 Hidden Layer를 늘리다 보면 Overfitting 과 함께 �
 이 것을 해결하기 위해 새로운 activation function인 Tanh(하이퍼볼릭 탄젠트 함수)와   
 ReLU(Rectified Linear Unit) 함수가 나왔다. (hands on 교재 365p)
 
+ReLu는 가중치총합  a 가 큰 경우에도 기울기(gradient)가 1로 유지되므로    
+a가 커도 그레디언트 감소 현상이 발생하지 않는다. CNN과 같이 레이어의 수가 많은 경우에 유용하다.  
+
 물론 나중에도 계속 기존 함수를 보완하는 함수들이 나오고 있다. 
 
 ```
