@@ -21,7 +21,17 @@
 
 
 - 이미지를 통째로 처리하는 대신에 타일로 나눠서 처리
+  픽셀 하나 하나 처리하려면 학습량이 어마무시하게 증가한다.  
+
 - 데이터 손실은 일어나지만 어차피 모든 데이터가 아닌 feature 데이터를 뽑아내는데 주안점
+
+       인식을 할 때 전체 영역을 두고 연관성을 조사하기 보다     
+       그 주변부에 한정해서 처리를 하는 것이 효율적이다.   
+       ( 감각을 느낄 때 그 주변 부위만 아프지 먼 곳은 아프지 않는 것처럼)   
+ 
+       공간적으로 인접한 신호들에 대한  correlation 관계를 비선형 필터를 적용해 추출  
+       이렇게 convolution한 특성을 살린 신경망 연산을 한다고 해서 CNN이라 부른다.  
+
 
 - 정보추출 문장분류 얼굴인식 등에 쓰임
 
@@ -80,4 +90,4 @@ Hidden state 에서 기억 및 메모리 수정
 - https://ebbnflow.tistory.com/119
 - https://dreamgonfly.github.io/rnn/2017/09/04/understanding-rnn.html
 - https://brunch.co.kr/@chris-song/9
-
+- https://blog.naver.com/laonple/220594258301
